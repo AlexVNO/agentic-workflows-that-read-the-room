@@ -20,7 +20,7 @@ network:
 engine:
   id: copilot
   copilot-sdk: true
-model: router
+model: mini
 safe-outputs:
   create-pull-request:
     title-prefix: "[mona] "
