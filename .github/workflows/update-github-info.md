@@ -20,11 +20,11 @@ network:
 engine:
   id: copilot
   copilot-sdk: true
+model: router
 safe-outputs:
   create-pull-request:
     title-prefix: "[mona] "
     draft: true
-    reviewers: [mona]
     base-branch: main
     fallback-as-issue: false
     allowed-files:
